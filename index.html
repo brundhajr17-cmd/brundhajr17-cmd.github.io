@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brundha J · M.E. CSE &amp; Aspiring Computer Science Professor</title>
+  <meta
+    name="description"
+    content="Portfolio of Brundha J — M.E. Computer Science & Engineering scholar (2025–2027), federated threat intelligence researcher (FedAPTStop, FedHealthStop), and aspiring Assistant Professor."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,400;1,9..144,600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle Texture & Cursor Spotlight -->
+  <div class="grain" aria-hidden="true"></div>
+  <div class="spot" id="spot" aria-hidden="true"></div>
+  <div class="scroll-line" id="scrollLine" aria-hidden="true"></div>
+
+  <!-- Floating Glass Navbar -->
+  <header class="nav" id="nav">
+    <a class="brand" href="#overview">
+      <span class="crest">BJ</span>
+      <span>Brundha <em>J</em></span>
+    </a>
+
+    <nav class="nav-pill" aria-label="Primary navigation">
+      <a href="#overview">Overview</a>
+      <a href="#teaching">Teaching</a>
+      <a href="#publications">Research</a>
+      <a href="#credentials">Journey</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="btn-glass print-btn" id="printBtn" type="button">Print CV</button>
+      <a class="btn-gold" href="#contact">Contact ↗</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section with Knowledge Graph Canvas & 3D Academic Dossier -->
+    <section class="hero" id="overview">
+      <canvas id="graphCanvas" aria-hidden="true"></canvas>
+      <div class="hero-glow g1" aria-hidden="true"></div>
+      <div class="hero-glow g2" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow rv">
+            <span class="pulse-dot"></span>
+            FACULTY CANDIDATE · M.E. CSE (2025 – APR 2027)
+          </div>
+
+          <h1 class="rv">
+            Teaching Minds.<br />
+            <span class="swap" id="swap">
+              <em class="on">Securing</em>
+              <em>Empowering</em>
+              <em>Mentoring</em>
+            </span>
+            Future Engineers.
+          </h1>
+
+          <p class="hero-lead rv">
+            Postgraduate <strong>M.E. Computer Science &amp; Engineering</strong> scholar publishing federated threat intelligence frameworks (<strong>FedAPTStop</strong> &amp; <strong>FedHealthStop</strong>) while combining Python, SQL, and Power BI mastery toward an <strong>Assistant Professor</strong> career.
+          </p>
+
+          <div class="hero-cta rv">
+            <a class="btn-gold" href="#publications">Explore Research →</a>
+            <a class="btn-glass" href="#teaching">Interactive Syllabus</a>
+            <a class="btn-link" href="mailto:brundhajr17@gmail.com">brundhajr17@gmail.com ↗</a>
+          </div>
+
+          <div class="metrics-strip rv">
+            <div class="metric">
+              <strong class="num" data-count="2">0</strong>
+              <span>Research Papers<br /><small>1 Indexed · 1 IEEE ICECONF</small></span>
+            </div>
+            <div class="metric">
+              <strong class="num" data-count="8.26" data-decimals="2">0</strong>
+              <span>B.Tech IT CGPA<br /><small>St. Joseph's College</small></span>
+            </div>
+            <div class="metric">
+              <strong class="num" data-count="2027">0</strong>
+              <span>M.E. CSE Completion<br /><small>April 2027</small></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3D Tilt Interactive Academic Showcase Card -->
+        <div class="hero-stage rv">
+          <div class="float-badge fb-top">
+            <span class="pulse-dot"></span> IEEE ICECONF 2026 · eCF Stage
+          </div>
+
+          <aside class="dossier gb" id="tiltCard" aria-label="Academic Dossier Card">
+            <div class="dossier-top">
+              <div class="seal">
+                <svg viewBox="0 0 80 80" fill="none" aria-hidden="true">
+                  <circle cx="40" cy="40" r="36" stroke="url(#goldRing)" stroke-width="1.5" stroke-dasharray="4 4" />
+                  <circle cx="40" cy="40" r="28" fill="rgba(229, 184, 105, 0.1)" stroke="rgba(229, 184, 105, 0.5)" />
+                  <defs>
+                    <linearGradient id="goldRing" x1="0" y1="0" x2="80" y2="80">
+                      <stop offset="0%" stop-color="#e5b869" />
+                      <stop offset="100%" stop-color="#38bdf8" />
+                    </linearGradient>
+                  </defs>
+                </svg>
+                <span>BJ</span>
+              </div>
+              <div>
+                <span class="kicker-mono">ACADEMIC MONOGRAPH</span>
+                <h2>Brundha J</h2>
+                <p>Aspiring Assistant Professor · CSE &amp; IT</p>
+              </div>
+            </div>
+
+            <div class="dossier-rows">
+              <div>
+                <span>DEGREE TRACK</span>
+                <strong>M.E. Computer Science &amp; Engineering (2025–2027)</strong>
+              </div>
+              <div>
+                <span>UNDERGRADUATE</span>
+                <strong>B.Tech Information Technology · 8.26 CGPA (2018)</strong>
+              </div>
+              <div>
+                <span>PUBLICATIONS</span>
+                <strong>FedAPTStop (Indexed) · FedHealthStop (IEEE 2026)</strong>
+              </div>
+              <div>
+                <span>LAB STACK</span>
+                <strong>Python · SQL Server · MySQL · PostgreSQL · Oracle · Power BI</strong>
+              </div>
+            </div>
+
+            <div class="dossier-bottom">
+              <span class="chip-gold">Fita Data Analytics Certified · 2025</span>
+              <span class="loc-tag">Chennai · IST</span>
+            </div>
+          </aside>
+
+          <div class="float-badge fb-bottom">
+            <code>fed_intel.mitigate(blast_radius="clinical")</code>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Academic Discipline Ticker -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>DATABASE MANAGEMENT SYSTEMS</span><i>◆</i>
+        <span>PYTHON PROGRAMMING</span><i>◆</i>
+        <span>POWER BI &amp; ANALYTICS</span><i>◆</i>
+        <span>FEDERATED THREAT INTELLIGENCE</span><i>◆</i>
+        <span>APT DETECTION &amp; PREDICTION</span><i>◆</i>
+        <span>IoMT SECURITY</span><i>◆</i>
+        <span>M.E. CSE 2025–2027</span><i>◆</i>
+        <span>DATABASE MANAGEMENT SYSTEMS</span><i>◆</i>
+        <span>PYTHON PROGRAMMING</span><i>◆</i>
+        <span>POWER BI &amp; ANALYTICS</span><i>◆</i>
+        <span>FEDERATED THREAT INTELLIGENCE</span><i>◆</i>
+        <span>APT DETECTION &amp; PREDICTION</span><i>◆</i>
+        <span>IoMT SECURITY</span><i>◆</i>
+        <span>M.E. CSE 2025–2027</span><i>◆</i>
+      </div>
+    </div>
+
+    <!-- Interactive Teaching & Syllabus Explorer -->
+    <section class="section" id="teaching">
+      <div class="container">
+        <div class="sec-head rv">
+          <div>
+            <span class="sec-kicker">01 · PEDAGOGY &amp; CURRICULUM</span>
+            <h2>Inside the <em>Classroom</em> &amp; Lab</h2>
+          </div>
+          <p class="sec-sub">
+            Select a subject below to inspect course modules, hands-on lab tools, and sample classroom exercises grounded in verified expertise.
+          </p>
+        </div>
+
+        <div class="syllabus-shell gb rv">
+          <!-- Left Course Selector -->
+          <div class="syllabus-tabs" role="tablist" aria-label="Teaching subjects">
+            <button class="syl-tab active" type="button" role="tab" aria-selected="true" data-course="dbms">
+              <span class="tab-no">01</span>
+              <div>
+                <strong>Database Management Systems</strong>
+                <small>SQL Server · SSMS · PostgreSQL · MySQL · Oracle</small>
+              </div>
+            </button>
+
+            <button class="syl-tab" type="button" role="tab" aria-selected="false" data-course="python">
+              <span class="tab-no">02</span>
+              <div>
+                <strong>Python Programming &amp; Debugging</strong>
+                <small>Core Python · PyCharm IDE · Problem Solving</small>
+              </div>
+            </button>
+
+            <button class="syl-tab" type="button" role="tab" aria-selected="false" data-course="bi">
+              <span class="tab-no">03</span>
+              <div>
+                <strong>Data Analytics &amp; Visualization</strong>
+                <small>Power BI · Data Cleaning · Trend Reporting</small>
+              </div>
+            </button>
+
+            <button class="syl-tab" type="button" role="tab" aria-selected="false" data-course="security">
+              <span class="tab-no">04</span>
+              <div>
+                <strong>Federated AI &amp; Threat Defense</strong>
+                <small>APT Detection · Attack Paths · IoMT Security</small>
+              </div>
+            </button>
+          </div>
+
+          <!-- Right Live Syllabus Preview Console -->
+          <div class="syllabus-view" id="syllabusView" role="tabpanel">
+            <div class="sv-head">
+              <span class="sv-badge" id="svBadge">CORE CSE / IT · THEORY &amp; LAB</span>
+              <span class="sv-tools" id="svTools">SSMS · SQL Server · Oracle</span>
+            </div>
+
+            <h3 id="svTitle">Database Management Systems</h3>
+            <p id="svDesc">
+              Teaching students how to design normalized schemas, enforce relational integrity, clean large datasets, and optimize query performance across enterprise database engines.
+            </p>
+
+            <div class="sv-modules" id="svModules">
+              <div><span>Module 01</span><strong>Relational Modeling &amp; Normalization</strong></div>
+              <div><span>Module 02</span><strong>SQL Extraction, Cleaning &amp; Joins</strong></div>
+              <div><span>Module 03</span><strong>Integrity Constraints &amp; SSMS Tuning</strong></div>
+              <div><span>Module 04</span><strong>Cross-Engine Lab (MySQL, PostgreSQL, Oracle)</strong></div>
+            </div>
+
+            <pre class="sv-code" id="svCode"><code>-- Lab Exercise: Clean &amp; aggregate telemetry in SQL Server (SSMS)
+SELECT department_id, COUNT(*) AS records_verified
+FROM dbo.student_lab_metrics
+WHERE integrity_status = 'VALID'
+GROUP BY department_id;</code></pre>
+          </div>
+        </div>
+
+        <!-- 3 Teaching Philosophy Pillars -->
+        <div class="pillars">
+          <article class="pillar gb rv">
+            <span class="roman">I</span>
+            <h3>Conceptual Clarity</h3>
+            <p>
+              Demystifying abstract computer science principles through clear visual explanations and step-by-step mental models.
+            </p>
+          </article>
+          <article class="pillar gb rv">
+            <span class="roman">II</span>
+            <h3>Applied Lab Rigor</h3>
+            <p>
+              Training students directly on industry tools — PyCharm, SSMS, PostgreSQL, Oracle, and Power BI — so theory translates into execution.
+            </p>
+          </article>
+          <article class="pillar gb rv">
+            <span class="roman">III</span>
+            <h3>Research Mentorship</h3>
+            <p>
+              Guiding undergraduate and postgraduate learners from problem formulation through IEEE-grade experimentation and technical writing.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Research & Publications -->
+    <section class="section" id="publications">
+      <div class="container">
+        <div class="sec-head rv">
+          <div>
+            <span class="sec-kicker">02 · PEER-REVIEWED &amp; SUBMITTED RESEARCH</span>
+            <h2>Federated Security <em>Monographs</em></h2>
+          </div>
+          <p class="sec-sub">
+            Click any stage in the research architecture below to inspect its role, or copy formatted IEEE-style citations.
+          </p>
+        </div>
+
+        <div class="pubs">
+          <!-- Paper 1 -->
+          <article class="pub gb rv">
+            <div class="shine"></div>
+            <div class="pub-head">
+              <span class="pub-tag tag-green">INDEXED PUBLICATION</span>
+              <span class="pub-venue">Multi-Campus Network Security</span>
+            </div>
+
+            <h3>
+              FedAPTStop: A Federated Threat Intelligence Framework for Multi-Campus APT Detection, Attack Path Prediction, and Autonomous Response
+            </h3>
+            <p class="pub-authors"><strong>Author:</strong> Brundha J</p>
+            <p class="pub-summary">
+              Addresses collaborative Advanced Persistent Threat (APT) defense across distributed academic campuses without exposing raw local logs — uniting federated learning with predictive attack-graph modeling and automated containment.
+            </p>
+
+            <div class="arch" data-arch="apt">
+              <button class="arch-node active" type="button" data-note="Distributed campus security nodes monitor local traffic while keeping sensitive raw logs private.">Campus Nodes</button>
+              <i>→</i>
+              <button class="arch-node" type="button" data-note="Model updates and threat indicators are aggregated across campuses via federated learning.">Federated Intel</button>
+              <i>→</i>
+              <button class="arch-node" type="button" data-note="Multi-stage stealthy APT behaviors are identified across correlated telemetry signals.">APT Detection</button>
+              <i>→</i>
+              <button class="arch-node" type="button" data-note="Probable lateral-movement routes are predicted before attackers reach critical campus assets.">Attack Path</button>
+              <i>→</i>
+              <button class="arch-node" type="button" data-note="Pre-authorized containment policies isolate compromised segments automatically.">Autonomous Response</button>
+            </div>
+            <div class="arch-note" id="note-apt">
+              Distributed campus security nodes monitor local traffic while keeping sensitive raw logs private.
+            </div>
+
+            <div class="pub-foot">
+              <div class="chips">
+                <span>Federated Learning</span>
+                <span>APT Detection</span>
+                <span>Attack Path Prediction</span>
+                <span>Autonomous Response</span>
+              </div>
+              <button
+                class="btn-glass copy-cite"
+                type="button"
+                data-cite="Brundha J, &quot;FedAPTStop: A Federated Threat Intelligence Framework for Multi-Campus APT Detection, Attack Path Prediction, and Autonomous Response.&quot;"
+              >
+                Copy Citation
+              </button>
+            </div>
+          </article>
+
+          <!-- Paper 2 -->
+          <article class="pub gb rv">
+            <div class="shine"></div>
+            <div class="pub-head">
+              <span class="pub-tag tag-blue">IEEE ICECONF 2026 · eCF STAGE</span>
+              <span class="pub-venue">3rd Intl. Conf. on AI &amp; Knowledge Discovery in Concurrent Engineering</span>
+            </div>
+
+            <h3>
+              FedHealthStop: Clinical Blast Radius Constrained Federated Threat Intelligence and Autonomous APT Mitigation in Multi-Hospital IoMT Networks
+            </h3>
+            <p class="pub-authors">
+              <strong>Authors:</strong> Brundha J, Chandrasekar A, Iswarya M
+            </p>
+            <p class="pub-summary">
+              Submitted to IEEE ICECONF 2026. Incorporates clinical blast-radius constraints into federated threat intelligence so multi-hospital Internet of Medical Things (IoMT) environments can mitigate APTs safely without interrupting critical care devices.
+            </p>
+
+            <div class="arch" data-arch="health">
+              <button class="arch-node active" type="button" data-note="Connected medical devices across partner hospitals generate localized IoMT security telemetry.">IoMT Telemetry</button>
+              <i>→</i>
+              <button class="arch-node" type="button" data-note="Hospitals share privacy-preserving federated threat intelligence without exposing patient data.">Federated Sync</button>
+              <i>→</i>
+              <button class="arch-node" type="button" data-note="Each candidate mitigation action is evaluated against patient-safety clinical blast-radius bounds.">Blast-Radius Guard</button>
+              <i>→</i>
+              <button class="arch-node" type="button" data-note="Verified, clinically safe mitigation isolates APT threats while preserving critical healthcare uptime.">Safe Mitigation</button>
+            </div>
+            <div class="arch-note" id="note-health">
+              Connected medical devices across partner hospitals generate localized IoMT security telemetry.
+            </div>
+
+            <div class="pub-foot">
+              <div class="chips">
+                <span>IEEE ICECONF 2026</span>
+                <span>IoMT Networks</span>
+                <span>Clinical Blast Radius</span>
+                <span>Autonomous Mitigation</span>
+              </div>
+              <button
+                class="btn-glass copy-cite"
+                type="button"
+                data-cite="Brundha J, Chandrasekar A, and Iswarya M, &quot;FedHealthStop: Clinical Blast Radius Constrained Federated Threat Intelligence and Autonomous APT Mitigation in Multi-Hospital IoMT Networks,&quot; 2026 3rd International Conference on Artificial Intelligence and Knowledge Discovery in Concurrent Engineering (ICECONF), IEEE."
+              >
+                Copy Citation
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Academic Journey & Credentials -->
+    <section class="section" id="credentials">
+      <div class="container journey-grid">
+        <div class="journey-sticky">
+          <span class="sec-kicker">03 · CREDENTIALS &amp; TIMELINE</span>
+          <h2 class="rv">From Engineering Foundations to <em>Faculty</em> Readiness.</h2>
+          <p class="rv">
+            Combining formal Computer Science &amp; Information Technology degrees with certified Data Analytics practice and peer-reviewed cybersecurity research.
+          </p>
+
+          <div class="cred-summary gb rv">
+            <span class="kicker-mono">TARGET ACADEMIC ROLE</span>
+            <strong>Assistant Professor · CSE / IT</strong>
+            <p>Available for academic teaching, lab instruction, and funded research mentorship.</p>
+          </div>
+        </div>
+
+        <div class="tl" id="tl">
+          <div class="tl-track"><div class="tl-fill" id="tlFill"></div></div>
+
+          <article class="step gb rv">
+            <span class="when">2025 – APR 2027</span>
+            <div class="step-top">
+              <h3>M.E. Computer Science &amp; Engineering</h3>
+              <span class="badge-live">IN PROGRESS</span>
+            </div>
+            <p class="org">Postgraduate Scholar · Expected Completion April 2027</p>
+            <ul>
+              <li>Published indexed paper <strong>FedAPTStop</strong> on multi-campus federated APT detection, attack path prediction, and autonomous response.</li>
+              <li>Submitted <strong>FedHealthStop</strong> to IEEE <strong>ICECONF 2026</strong> with co-authors Chandrasekar A and Iswarya M.</li>
+              <li>Preparing to transition into university teaching and academic research as an Assistant Professor.</li>
+            </ul>
+          </article>
+
+          <article class="step gb rv">
+            <span class="when">2025</span>
+            <div class="step-top">
+              <h3>Data Analytics Certification &amp; BI Practice</h3>
+              <span class="badge-gold">CERTIFIED</span>
+            </div>
+            <p class="org">Fita Academy · Python, SQL Server (SSMS) &amp; Power BI</p>
+            <ul>
+              <li>Earned Certification in Data Analytics (Fita Academy, 2025).</li>
+              <li>Designed interactive Power BI dashboards and visualizations to analyze business trends.</li>
+              <li>Wrote SQL queries in SQL Server Management Studio (SSMS) to extract, clean, and optimize large datasets across SQL Server, MySQL, PostgreSQL, and Oracle.</li>
+              <li>Built and debugged Python scripts using PyCharm IDE.</li>
+            </ul>
+          </article>
+
+          <article class="step gb rv">
+            <span class="when">2018</span>
+            <div class="step-top">
+              <h3>B.Tech – Information Technology</h3>
+              <span class="badge-gold">8.26 CGPA</span>
+            </div>
+            <p class="org">St. Joseph's College of Engineering · Chennai, Tamil Nadu</p>
+            <ul>
+              <li>Completed Bachelor of Technology in Information Technology with an 8.26 CGPA, grounding core software engineering and database fundamentals.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-box gb rv">
+          <div class="contact-left">
+            <span class="sec-kicker">04 · FACULTY &amp; RESEARCH INQUIRIES</span>
+            <h2>Let's connect on <em>Teaching</em> &amp; Research.</h2>
+            <p>
+              Open to Assistant Professor / Lecturer opportunities in Computer Science &amp; Engineering or Information Technology, as well as IEEE research collaborations.
+            </p>
+            <div class="live-clock">
+              <span class="pulse-dot"></span>
+              <span>Chennai, Tamil Nadu ·</span>
+              <strong id="clock">--:--:-- IST</strong>
+            </div>
+          </div>
+
+          <div class="contact-right">
+            <div class="c-row">
+              <div>
+                <span class="kicker-mono">EMAIL</span>
+                <strong id="emailText">brundhajr17@gmail.com</strong>
+              </div>
+              <div class="c-btns">
+                <a class="btn-glass" href="mailto:brundhajr17@gmail.com">Email ↗</a>
+                <button class="btn-glass" id="copyEmailBtn" type="button">Copy</button>
+              </div>
+            </div>
+
+            <div class="c-row">
+              <div>
+                <span class="kicker-mono">PHONE</span>
+                <strong id="phoneText">+91 7358507603</strong>
+              </div>
+              <div class="c-btns">
+                <a class="btn-glass" href="tel:+917358507603">Call</a>
+                <button class="btn-glass" id="copyPhoneBtn" type="button">Copy</button>
+              </div>
+            </div>
+
+            <div class="c-row">
+              <div>
+                <span class="kicker-mono">ACADEMIC GOAL</span>
+                <strong>Assistant Professor · M.E. CSE (Apr 2027)</strong>
+              </div>
+              <button class="btn-gold" id="printBtnBottom" type="button">Print CV</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <span>© 2026 Brundha J · Academic &amp; Research Portfolio</span>
+    <span>M.E. CSE · FedAPTStop · IEEE ICECONF 2026</span>
+    <a href="#overview">Back to top ↑</a>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
